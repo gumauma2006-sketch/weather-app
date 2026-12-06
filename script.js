@@ -1,3 +1,5 @@
+const API_BASE_URL =
+"https://weather-api-backend.gumauma2006.workers.dev";
 function getWeatherEmoji(condition, icon) {
     if (condition === "Clear") {
         return icon.endsWith("n") ? "🌙" : "☀️";
