@@ -441,7 +441,7 @@ function getLocation() {
             try {
 
                 const url =
-                    `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${apiKey}&units=metric`;
+`${API_BASE_URL}/weather?lat=${lat}&lon=${lon}`;
 
 
                 const response =
