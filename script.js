@@ -450,9 +450,7 @@ function getLocation() {
 
                 if (!response.ok) {
 
-                    throw new Error(
-                        "Weather unavailable"
-                    );
+                    throw new Error(data.message || "Weather unavailable");
 
                 }
 
