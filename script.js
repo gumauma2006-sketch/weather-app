@@ -89,7 +89,7 @@ async function getWeather() {
         // Current Weather API
 
         const weatherUrl =
-            `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&appid=${apiKey}&units=metric`;
+    `${API_BASE_URL}/weather?city=${encodeURIComponent(city)}`;
 
 
         const weatherResponse = await fetch(weatherUrl);
@@ -108,7 +108,7 @@ async function getWeather() {
         // Forecast API
 
         const forecastUrl =
-            `https://api.openweathermap.org/data/2.5/forecast?q=${encodeURIComponent(city)}&appid=${apiKey}&units=metric`;
+`${API_BASE_URL}/forecast?city=${encodeURIComponent(city)}`;
 
 
         const forecastResponse = await fetch(forecastUrl);
