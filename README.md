@@ -43,11 +43,13 @@ weather-app/
 
 ## How to Run the Project
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Configure your OpenWeather API key in "config.js".
-4. Open "index.html" in a web browser.
-5. Enter a city name and click Search to view weather information.
+1. Open the live Weather App using the link below.
+2. Enter a city name in the search box.
+3. Click the Search button to view current weather information.
+4. Use the Refresh Weather button to update the weather.
+5. Click Use My Location to get weather information for your current location.
+
+Live App: https://gumauma2006-sketch.github.io/weather-app/
 
 ## Author
 
