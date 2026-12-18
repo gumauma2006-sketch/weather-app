@@ -30,12 +30,14 @@ The project helped me practise front-end web development, API integration, and J
 
 ## 📂 Project Structure
 
+
 weather-app/
 │
-├── index.html    # Main webpage structure
-├── style.css     # Styling and layout
-├── script.js     # Weather app functionality
-└── README.md     # Project documentation
+├── index.html       # Main webpage structure
+├── style.css        # Styling and layout
+├── script.js        # Weather app functionality
+└── README.md        # Project documentation
+
 
 ## 📸 Project Screenshot
 
