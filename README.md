@@ -1,6 +1,8 @@
 # 🌦️ Weather App
 
-A responsive weather application that displays current weather information and a 5-day forecast using the OpenWeather API.
+A responsive weather application that displays real-time weather information and a 5-day forecast using the OpenWeather API.
+
+The application uses a Cloudflare Workers backend to securely handle API requests without exposing the API key in the frontend code.
 
 ## 📌 About the Project
 
@@ -10,23 +12,25 @@ The project helped me practise front-end web development, API integration, and J
 
 ## ✨ Features
 
-- 🌍 Search weather information by city name
-- 🌡️ Display current temperature
-- ☁️ Show current weather conditions
-- 💧 Display humidity levels
-- 💨 Display wind speed
-- 📅 Show a 5-day weather forecast
-- 🌤️ Display weather icons
-- 📱 Responsive design for different screen sizes
-- ⚡ Fetch real-time weather information
-- ❌ Display error messages for invalid city names
+- 🌍 Search weather information by city name.
+- 🌡️ Display current temperature.
+- ☁️ Show current weather conditions.
+- 💧 Display humidity levels.
+- 💨 Display wind speed.
+- 📅 Show a 5-day weather forecast.
+- 🌤️ Display weather icons based on weather conditions.
+- 📱 Responsive design for different screen sizes.
+- ⚡ Fetch real-time weather information through the backend API.
+- ❌ Display error messages for invalid city names.
 
 ## 🛠️ Technologies Used
 
-- HTML5 – Structure of the application
-- CSS3 – Styling and responsive design
-- JavaScript – Application logic and API integration
-- OpenWeather API – Fetching real-time weather information
+- **HTML5** – Structure of the application.
+- **CSS3** – Styling and responsive design.
+- **JavaScript** – Application logic and backend API communication.
+- **Cloudflare Workers** – Handles backend API requests.
+- **OpenWeather API** – Provides real-time weather information and forecast data.
+- **GitHub Pages** – Hosts the frontend application.
 
 ## 📂 Project Structure
 
