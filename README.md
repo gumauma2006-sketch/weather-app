@@ -46,7 +46,7 @@ weather-app/
 ```
 
 
-## 📸 Project Screenshot
+## Project Screenshot
 
 ![Weather App Screenshot](IMG_20261208_160816.jpg)
 
@@ -58,14 +58,13 @@ weather-app/
 4. Use the Refresh Weather button to update the weather.
 5. Click Use My Location to get weather information for your current location.
 
-Live App: https://gumauma2006-sketch.github.io/weather-app/
+**Live Application:** [Open Weather App](https://gumauma2006-sketch.github.io/weather-app/)
 
 ## Author
 
-Name: G. Umadevi
+**G. Umadevi**  
+B.Tech – Computer Science and Engineering
 
-Education: B.Tech – Computer Science Engineering
+**GitHub:** [gumauma2006-sketch](https://github.com/gumauma2006-sketch)
 
-GitHub: "gumauma2006-sketch" (https://github.com/gumauma2006-sketch)
-
-Project: Weather App
+This project was developed to gain practical experience in frontend development, API integration, responsive web design, and backend communication.
