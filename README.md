@@ -37,6 +37,10 @@ weather-app/
 ├── script.js     # Weather app functionality
 └── README.md     # Project documentation
 
+## 📸 Project Screenshot
+
+![Weather App Screenshot](IMG_20261208_160816.jpg)
+
 ## How to Run the Project
 
 1. Download or clone this repository.
