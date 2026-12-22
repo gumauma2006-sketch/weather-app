@@ -50,6 +50,13 @@ weather-app/
 
 ![Weather App Screenshot](IMG_20261208_160816.jpg)
 
+## Security
+
+- The OpenWeather API key is not stored in the frontend code.
+- API requests are handled through a Cloudflare Worker backend.
+- The API key is securely stored as a Cloudflare Worker secret named "OPENWEATHER_API_KEY".
+- CORS and rate limiting are configured in the backend to help protect the API.
+
 ## How to Run the Project
 
 1. Open the live Weather App using the link below.
